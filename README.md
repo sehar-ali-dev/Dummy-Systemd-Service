@@ -218,8 +218,10 @@ WantedBy=multi-user.target                     # Multi-user mode mein enable hog
 - Service ke liye separate user group create kar sakte hain
 - Firewall rules apply karne ka farsad rakhein agar network access chahiye
 
-## 📚 Additional Resources
+[## 📚 Additional Resources
 
 - Systemd documentation: https://www.freedesktop.org/software/systemd/man/
 - systemctl manual: `man systemctl`
-- journalctl manual: `man journalctl`
+- journalctl manual: `man journalctl`]
+
+(https://roadmap.sh/projects/dummy-systemd-service)
