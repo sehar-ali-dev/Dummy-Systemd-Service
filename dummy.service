@@ -1,0 +1,15 @@
+[Unit]
+Description=Dummy Systemd Background Service
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/dummy.sh
+Restart=always
+RestartSec=5
+StandardOutput=journal+console
+StandardError=journal+console
+User=root
+
+[Install]
+WantedBy=multi-user.target
